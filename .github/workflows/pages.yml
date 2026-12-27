@@ -27,7 +27,7 @@ jobs:
       - name: Build site
         run: |
           mkdir -p _site
-          cp "JGA Challenge.html" _site/index.html
+          cp JGA-Noeggi.html _site/index.html
           touch _site/.nojekyll
 
       - name: Setup Pages
